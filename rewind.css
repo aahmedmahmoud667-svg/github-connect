@@ -7,8 +7,11 @@
     flex-direction: row;
     top: 0;
     position: fixed;
-    left: 50%;
-    padding-left: 20px;
-    padding-right: 20px;
-    
+    left: 40%;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.home {
+    padding-top: 20lh;
 }
