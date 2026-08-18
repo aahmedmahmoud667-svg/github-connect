@@ -1,0 +1,8 @@
+.nav {
+    background-color: #A49E8D;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
