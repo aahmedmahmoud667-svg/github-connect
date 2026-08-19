@@ -10,6 +10,7 @@
     left: 40%;
     padding-left: 15px;
     padding-right: 15px;
+    flex-wrap: nowrap;
 
     .links{
         display: flex;
